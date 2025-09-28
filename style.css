@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    position: relative;
+}
+
+
+.box {
+    width: 500px;
+    height: 300px;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid blue;       
+    outline: 15px dotted red;     
+    text-align: center;
+}
+
+.label {
+    position: absolute;
+    right: -150px;   
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.label.solid {
+    top: 88%;  
+    line-height: 1; 
+    
+    
+}
+.label.solid::before {
+    content: "";
+    position: absolute;
+    left: -48px;
+    top: 80%;
+    width: 142px;
+    height: 2px;
+    background: black;
+}
+.label.solid span {
+    position: relative;
+    top: -6px;  
+    left: -15px; 
+}
+
+
+.label.dotted {
+    top: 100%; 
+    line-height: 1; 
+    transform: translateY(-2px);
+}
+.label.dotted::before {
+    content: "";
+    position: absolute;
+    left:-15px;
+    top: 80%;
+    width: 140px;
+    height: 2px;
+    background: black;
+}
+.label.dotted span {
+    position: relative;
+    top: -6px;   
+}
+
+
